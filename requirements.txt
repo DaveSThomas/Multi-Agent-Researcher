@@ -1,0 +1,21 @@
+# Core LLM + LangChain eco systems
+# Check version with pip index versons <package_name> e.g. pip index versions langchain
+langchain==1.7.1
+langchain-core==1.9.6
+langchain-community==0.4.2
+langchain-groq==1.2.1
+# langchain-openai>=0.1.0
+streamlit==1.69.0
+
+# Tavily Search Tools
+tavily-python==0.8.5
+
+# Web Scrapping
+beautifulsoup4==4.15.0
+readability-lxml>=0.8.4
+trafilatura==2.4.0
+requests==2.34.2
+lxml==6.2.1
+
+# Environment Variables
+python-dotenv==1.2.4
