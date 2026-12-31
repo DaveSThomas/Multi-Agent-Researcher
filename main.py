@@ -1,4 +1,4 @@
-from src.tools.tools import web_search, scrape_url
+from src.Pipelines.pipeline import run_research_pipeline
 
-output = web_search("Latest news on AI research")
-print(output)  
+topic = "The impact of AI on the job market"
+run_research_pipeline(topic)

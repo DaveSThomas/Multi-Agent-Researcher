@@ -91,7 +91,7 @@ def scrape_url(url: str) -> str:
         ]):
             tag.decompose()
 
-        text = soup.get_text(seperator=" ", strip=True)
+        text = soup.get_text(separator=" ", strip=True)
 
         if text and len(text.strip()) > 200:
             cleaned = re.sub(r'\s+', ' ', text)
@@ -100,6 +100,7 @@ def scrape_url(url: str) -> str:
         # ======================================================
         # Strategy 3 -> Fallback full page extraction
         # ======================================================
+        soup = BeautifulSoup(html, "html.parser")
 
         for tag in soup([
             "script",
@@ -112,7 +113,7 @@ def scrape_url(url: str) -> str:
         ]):
             tag.decompose()
 
-        text = soup.get_text(seperator=" ", strip=True)
+        text = soup.get_text(separator=" ", strip=True)
 
         cleaned = re.sub(r'\s+', ' ', text)
 
